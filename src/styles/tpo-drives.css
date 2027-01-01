@@ -1,0 +1,116 @@
+/* ---------- Scoped base and protection from global CSS ---------- */
+#tdrives{width:100%;min-height:100vh;background:#FAF8F2;color:#101613;font-family:Inter,sans-serif;font-size:16px;font-weight:400;line-height:normal;letter-spacing:normal;text-align:left;color-scheme:light}
+#tdrives *{margin:0;padding:0;box-sizing:border-box}
+
+#tdrives :where(aside,main,section,article,div,p,span,b,small){text-align:left;text-transform:none}
+#tdrives :where(aside,main,section,article){background:none;border:0;box-shadow:none;position:static;width:auto;height:auto;max-width:none}
+#tdrives :where(h1,h2,h3){color:inherit;background:none;border:0;text-align:left;text-transform:none;font-weight:700;line-height:normal;letter-spacing:normal}
+#tdrives :where(a){color:inherit;text-decoration:none}
+#tdrives :where(form,input,select,button,label){height:auto;min-width:0;margin:0;box-shadow:none;text-align:left;text-transform:none;letter-spacing:normal;line-height:normal}
+#tdrives :where(button){width:auto;text-align:center}
+
+#tdrives nav{display:block;width:auto;height:auto;margin:0;padding:0;background:none;border:0;box-shadow:none;position:static;align-items:stretch;justify-content:flex-start;flex-wrap:nowrap;text-align:left}
+#tdrives nav a::before,#tdrives nav a::after{content:none}
+
+/* ---------- Sidebar (identical on same look as the other pages) ---------- */
+#tdrives .app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+#tdrives .sb{display:flex;flex-direction:column;position:sticky;top:0;width:auto;height:100vh;margin:0;padding:28px 20px;background:#123B29;color:#DCE8DE;border:0;box-shadow:none;font-family:Inter,sans-serif;font-size:16px;line-height:normal;letter-spacing:normal;text-align:left}
+#tdrives .sb-logo{display:block;width:auto;height:auto;margin:0;padding:0 10px 28px;background:none;font-family:"Plus Jakarta Sans",sans-serif;font-size:27px;font-weight:800;font-style:normal;line-height:normal;letter-spacing:normal;text-align:left;text-transform:none;text-shadow:none;color:#fff}
+#tdrives .sb-logo span{font:inherit;letter-spacing:normal;color:#8FC7A6}
+#tdrives .sb-nav{display:flex;flex-direction:column;gap:5px}
+#tdrives .sb-nav a{display:flex;justify-content:space-between;width:auto;margin:0;padding:12px 13px;border:0;border-radius:11px;font-size:14px;font-weight:500;line-height:normal;letter-spacing:normal;text-align:left;text-transform:none}
+#tdrives .sb-nav a:hover{background:rgba(255,255,255,.07);color:#fff}
+#tdrives .sb-nav a.active{background:#fff;color:#123B29;font-weight:700}
+#tdrives .sb-badge{position:static;width:auto;height:auto;border:0;line-height:normal;background:#DCEBDD;color:#1E5B3F;font-size:11px;font-weight:800;padding:2px 7px;border-radius:99px}
+#tdrives .sb-profile{margin-top:auto;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px}
+#tdrives .sb-avatar{width:42px;height:42px;border-radius:50%;background:#8FC7A6;color:#123B29;display:grid;place-items:center;text-align:center;font-weight:800;margin-bottom:11px}
+#tdrives .sb-profile b{color:#fff;font-size:14px;display:block}
+#tdrives .sb-profile span{font-size:12px;color:#AFC4B4}
+#tdrives .sb-logout{margin-top:14px;font-size:13px;font-weight:600}
+
+/* ---------- Main and header ---------- */
+#tdrives .main{padding:30px 36px 60px;max-width:1280px;width:100%;margin:auto}
+#tdrives .top{position:static;width:auto;height:auto;background:none;border:0;box-shadow:none;padding:0;display:flex;flex-direction:row;justify-content:space-between;align-items:flex-end;gap:18px;margin:0 0 26px;text-align:left}
+#tdrives .top h1{font-family:"Plus Jakarta Sans",sans-serif;font-size:31px;letter-spacing:-.8px;text-align:left;margin:0}
+#tdrives .top p{color:#68736B;margin-top:5px;font-size:14px}
+#tdrives .top-actions{display:flex;gap:10px;flex-wrap:wrap}
+#tdrives .btn{border:0;background:#123B29;color:#fff;padding:13px 21px;border-radius:12px;font-family:Inter,sans-serif;font-weight:700;font-size:14px;cursor:pointer}
+#tdrives .btn:hover{background:#1E5B3F;transform:translateY(-1px)}
+#tdrives .btn.ghost{background:#fff;color:#123B29;border:1px solid #DDD6C4}
+
+/* ---------- Stat cards ---------- */
+#tdrives .td-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:20px}
+#tdrives .td-stat{display:block;position:static;width:auto;height:auto;min-height:0;background:#fff;color:#101613;border:1px solid #E6DFCE;border-radius:18px;box-shadow:none;padding:21px;text-align:left;transition:.25s;cursor:pointer}
+#tdrives .td-stat::before,#tdrives .td-stat::after{content:none}
+#tdrives .td-stat:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(18,59,41,.08)}
+#tdrives .td-stat span{font-size:13px;color:#68736B;font-weight:500}
+#tdrives .td-stat b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:31px;font-weight:700;margin:8px 0 4px;letter-spacing:-.8px;color:inherit}
+#tdrives .td-stat small{font-size:smaller;color:#1E5B3F;font-weight:600}
+#tdrives .td-stat.is-selected{background:#123B29;color:#fff;border-color:#123B29}
+#tdrives .td-stat.is-selected span,#tdrives .td-stat.is-selected small{color:#AFC4B4}
+
+/* ---------- Panel and toolbar ---------- */
+#tdrives .panel{background:#fff;border:1px solid #E6DFCE;border-radius:20px;padding:24px;margin-bottom:20px}
+#tdrives .panel-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}
+#tdrives .panel h2{font-family:"Plus Jakarta Sans",sans-serif;font-size:19px;letter-spacing:-.4px}
+#tdrives .panel-head span{font-size:13px;color:#68736B;font-weight:600}
+#tdrives .toolbar{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:11px;margin-bottom:16px}
+#tdrives .toolbar input,#tdrives .toolbar select{width:100%;padding:12px 14px;border:1px solid #DDD6C4;border-radius:12px;background-color:#FAF8F2;color:#000;font:500 14px Inter,sans-serif;outline:none}
+#tdrives .toolbar select{appearance:auto}
+#tdrives .toolbar input:focus,#tdrives .toolbar select:focus{border-color:#1E5B3F;background-color:#fff;box-shadow:0 0 0 4px rgba(30,91,63,.1)}
+
+/* ---------- Drive rows ---------- */
+#tdrives .drive{display:flex;gap:14px;padding:17px 0;border-top:1px solid #EEE8D8;align-items:center}
+#tdrives .drive:first-of-type{border-top:0}
+#tdrives .date{background:#F3EFE2;border-radius:11px;padding:9px 11px;text-align:center;font-weight:800;color:#123B29;font-size:12px;min-width:64px;line-height:1.5}
+#tdrives .drive-info{flex:1;min-width:0}
+#tdrives .drive-info b{font-size:15px;display:block}
+#tdrives .drive-info span{font-size:12px;color:#68736B;line-height:1.6}
+#tdrives .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+#tdrives .tags span{font-size:11px;font-weight:600;background:#F3EFE2;padding:4px 8px;border-radius:99px;color:#5B675F}
+#tdrives .pill{font-size:11px;font-weight:800;padding:5px 9px;border-radius:99px;background:#E7F2EA;color:#1E5B3F;white-space:nowrap}
+#tdrives .pill.wait{background:#FFF3D6;color:#8A6414}
+#tdrives .pill.done{background:#EEF0EA;color:#5B675F}
+#tdrives .actions{display:flex;gap:7px}
+#tdrives .small-btn{border:1px solid #DDD6C4;background:#fff;color:#000;padding:9px 13px;border-radius:10px;font-family:Inter,sans-serif;font-weight:700;font-size:12px;cursor:pointer}
+#tdrives .small-btn.primary{background:#123B29;color:#fff;border-color:#123B29}
+#tdrives .empty{text-align:center;padding:38px 18px;color:#68736B}
+#tdrives .empty b{font-family:"Plus Jakarta Sans",sans-serif;color:#101613;display:block;font-size:17px;margin-bottom:7px;text-align:center}
+
+/* ---------- Modal ---------- */
+#tdrives .modal-bg{position:fixed;inset:0;background:rgba(16,22,19,.45);backdrop-filter:blur(3px);display:none;place-items:center;z-index:20;padding:20px}
+#tdrives .modal-bg.show{display:grid}
+#tdrives .modal{position:static;display:block;height:auto;transform:none;opacity:1;background:#FAF8F2;border-radius:22px;padding:30px;max-width:520px;width:100%;max-height:92vh;overflow-y:auto;animation:tdrives-up .35s ease both}
+#tdrives .modal h3{font-family:"Plus Jakarta Sans",sans-serif;font-size:23px;letter-spacing:-.5px}
+#tdrives .modal .hint{color:#68736B;font-size:13px;margin:7px 0 22px;line-height:1.6}
+#tdrives .form{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+#tdrives .field.full{grid-column:1/-1}
+#tdrives label{font-size:13px;font-weight:600;display:block;margin-bottom:7px;color:inherit;text-align:left}
+#tdrives .modal input,#tdrives .modal select{width:100%;padding:12px 14px;border:1px solid #DDD6C4;border-radius:12px;background-color:#fff;color:#000;font:500 14px Inter,sans-serif;outline:none}
+#tdrives .modal select{appearance:auto}
+#tdrives .modal-actions{display:flex;gap:10px;margin-top:24px}
+#tdrives .modal-actions button{flex:1;padding:14px;border-radius:12px;font-family:Inter,sans-serif;font-size:13.333px;font-weight:700;cursor:pointer}
+#tdrives .modal-actions .cancel{border:1px solid #DDD6C4;background:#fff;color:#000}
+#tdrives .modal-actions .confirm{border:0;background:#123B29;color:#fff}
+
+/* ---------- Toast and reveal ---------- */
+#tdrives .toast{position:fixed;right:24px;bottom:24px;background:#123B29;color:#fff;padding:16px 20px;border-radius:14px;font-weight:600;font-size:14px;box-shadow:0 20px 40px rgba(0,0,0,.18);transform:translateY(90px);opacity:0;transition:.35s;z-index:30;max-width:calc(100vw - 48px)}
+#tdrives .toast.show{transform:none;opacity:1}
+#tdrives .reveal{animation:tdrives-up .6s ease both}
+@keyframes tdrives-up{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1050px){
+  #tdrives .td-stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  #tdrives .app{grid-template-columns:1fr}
+  #tdrives .sb{position:static;height:auto}
+  #tdrives .sb-nav{flex-direction:row;overflow:auto}
+  #tdrives .sb-profile{display:none}
+  #tdrives .main{padding:24px 18px}
+  #tdrives .top{flex-direction:column;align-items:flex-start}
+  #tdrives .toolbar{grid-template-columns:1fr}
+  #tdrives .drive{align-items:flex-start;flex-wrap:wrap}
+  #tdrives .form{grid-template-columns:1fr}
+}

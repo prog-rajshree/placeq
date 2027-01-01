@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+  --green-dark:#123B29;
+  --green:#1E5B3F;
+  --green-soft:#8FC7A6;
+  --cream:#FAF8F2;
+  --border:#E6DFCE;
+  --ink:#101613;
+  --muted:#68736B;
+}
+
+body{
+  font-family:Inter,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+}
+
+a{text-decoration:none;color:inherit}
+button{font-family:Inter,sans-serif;cursor:pointer}

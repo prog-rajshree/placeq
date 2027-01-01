@@ -1,0 +1,88 @@
+/* Block styles coming from other CSS files */
+#jb *{all:revert;margin:0;padding:0;box-sizing:border-box}
+
+body{margin:0}
+#jb{all:revert;width:100%;min-height:100vh;margin:0;padding:0;text-align:left;line-height:normal;letter-spacing:normal;font-family:Inter,sans-serif;font-size:16px;background:#FAF8F2;color:#101613}
+#jb a{text-decoration:none;color:inherit}
+#jb button{font-family:Inter,sans-serif}
+#jb .app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+#jb .sidebar{background:#123B29;color:#DCE8DE;padding:28px 20px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+#jb .logo{font-family:"Plus Jakarta Sans";font-size:27px;font-weight:800;color:#fff;padding:0 10px 28px}
+#jb .logo span{color:#8FC7A6}
+#jb .nav{display:flex;flex-direction:column;gap:5px}
+#jb .nav a{padding:12px 13px;border-radius:11px;font-size:14px;font-weight:500;display:flex;justify-content:space-between}
+#jb .nav a:hover{background:rgba(255,255,255,.07);color:#fff}
+#jb .nav a.active{background:#fff;color:#123B29;font-weight:700}
+#jb .badge{background:#DCEBDD;color:#1E5B3F;font-size:11px;font-weight:800;padding:2px 7px;border-radius:99px}
+#jb .side-profile{margin-top:auto;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px}
+#jb .avatar{width:42px;height:42px;border-radius:50%;background:#8FC7A6;color:#123B29;display:grid;place-items:center;font-weight:800;margin-bottom:11px}
+#jb .side-profile b{color:#fff;font-size:14px;display:block}
+#jb .side-profile span{display:block;font-size:12px;color:#AFC4B4}
+#jb .logout{display:block;margin-top:14px;font-size:13px;font-weight:600}
+#jb .main{padding:30px 36px 60px;max-width:1280px;width:100%;margin:auto}
+#jb .top h1{font-family:"Plus Jakarta Sans";font-size:31px;letter-spacing:-.8px}
+#jb .top p{color:#68736B;margin-top:5px;font-size:14px}
+#jb .top p b{color:#123B29}
+#jb .toolbar{background:#fff;border:1px solid #E6DFCE;border-radius:18px;padding:16px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:12px;margin:24px 0 16px}
+#jb .toolbar input,#jb .toolbar select{width:100%;padding:13px 15px;border:1px solid #DDD6C4;border-radius:12px;background:#FAF8F2;font:500 14px Inter;outline:none}
+#jb .toolbar input:focus,#jb .toolbar select:focus{border-color:#1E5B3F;background:#fff;box-shadow:0 0 0 4px rgba(30,91,63,.1)}
+#jb .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+#jb .chips button{border:1px solid #DDD6C4;background:#fff;padding:9px 15px;border-radius:99px;font-weight:600;font-size:13px;cursor:pointer}
+#jb .chips button.active{background:#123B29;color:#fff;border-color:#123B29}
+#jb .result-line{display:flex;justify-content:space-between;margin-bottom:14px;font-size:14px;color:#68736B}
+#jb .result-line b{color:#101613}
+#jb .jobs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#jb .card{background:#fff;border:1px solid #E6DFCE;border-radius:20px;padding:24px;cursor:pointer;transition:.25s}
+#jb .card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(18,59,41,.09);border-color:#CBD8CC}
+#jb .card-top{display:flex;gap:15px;align-items:flex-start}
+#jb .company{width:52px;height:52px;border-radius:15px;background:#EAF0E6;color:#123B29;display:grid;place-items:center;font-family:"Plus Jakarta Sans";font-weight:800;flex-shrink:0}
+#jb .card h3{font-family:"Plus Jakarta Sans";font-size:18px;line-height:1.3}
+#jb .company-name{color:#68736B;font-size:13px;margin-top:4px;font-weight:500}
+#jb .save{margin-left:auto;border:1px solid #DDD6C4;background:#fff;width:38px;height:38px;border-radius:11px;cursor:pointer;font-size:16px;color:#8A948C;flex-shrink:0}
+#jb .save.saved{background:#123B29;color:#fff;border-color:#123B29}
+#jb .meta{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0;color:#4C5850;font-size:13px;font-weight:500}
+#jb .tags{display:flex;gap:6px;flex-wrap:wrap}
+#jb .tags span{font-size:11px;font-weight:600;background:#F3EFE2;padding:5px 9px;border-radius:99px;color:#5B675F}
+#jb .tags span.have{background:#E7F2EA;color:#1E5B3F}
+#jb .card-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #EEE8D8;margin-top:20px;padding-top:17px}
+#jb .match b{font-family:"Plus Jakarta Sans";font-size:21px;color:#1E5B3F}
+#jb .match span{font-size:12px;color:#68736B}
+#jb .deadline{font-size:12px;font-weight:700;color:#68736B;margin-top:2px}
+#jb .deadline.urgent{color:#B44A2B}
+#jb .apply{border:0;background:#123B29;color:#fff;padding:11px 19px;border-radius:11px;font-weight:700;font-size:13px;cursor:pointer}
+#jb .apply:hover{background:#1E5B3F}
+#jb .apply.applied{background:#E7F2EA;color:#1E5B3F;cursor:default}
+#jb .apply:disabled{background:#EDE7D7;color:#8A948C;cursor:not-allowed}
+#jb .eligibility{margin-top:14px;font-size:12px;font-weight:700}
+#jb .eligibility.yes{color:#1E5B3F}
+#jb .eligibility.no{color:#B44A2B}
+#jb .empty{grid-column:1/-1;text-align:center;background:#fff;border:1px dashed #C9C0A8;border-radius:20px;padding:60px 24px;color:#68736B}
+#jb .empty b{font-family:"Plus Jakarta Sans";font-size:20px;color:#101613;display:block;margin-bottom:8px}
+#jb .overlay{position:fixed;inset:0;background:rgba(16,22,19,.45);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.3s;z-index:20}
+#jb .overlay.show{opacity:1;pointer-events:auto}
+#jb .drawer{position:fixed;top:0;right:0;width:min(520px,100%);height:100vh;background:#FAF8F2;z-index:21;transform:translateX(105%);transition:.38s cubic-bezier(.22,1,.36,1);overflow-y:auto;padding:30px}
+#jb .drawer.show{transform:none}
+#jb .closeBtn{border:1px solid #DDD6C4;background:#fff;width:40px;height:40px;border-radius:12px;cursor:pointer;font-weight:800;float:right}
+#jb .drawer .company{width:62px;height:62px;font-size:19px;margin-bottom:18px}
+#jb .drawer h2{font-family:"Plus Jakarta Sans";font-size:28px;letter-spacing:-.7px;line-height:1.2}
+#jb .drawer .sub{color:#68736B;margin-top:7px;font-size:14px}
+#jb .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+#jb .detail{background:#fff;border:1px solid #E6DFCE;border-radius:15px;padding:16px}
+#jb .detail span{font-size:12px;color:#68736B;display:block;margin-bottom:5px}
+#jb .detail b{font-size:14px}
+#jb .drawer h4{font-family:"Plus Jakarta Sans";margin:26px 0 11px;font-size:16px}
+#jb .drawer p,#jb .drawer li{color:#4C5850;font-size:14px;line-height:1.7}
+#jb .drawer ul{padding-left:19px}
+#jb .skill-row{display:flex;justify-content:space-between;font-size:13px;margin:13px 0 7px}
+#jb .bar{height:8px;background:#EDE7D7;border-radius:99px;overflow:hidden}
+#jb .bar i{display:block;height:100%;background:#2E7D52;border-radius:99px}
+#jb .drawer-apply{width:100%;margin-top:30px;padding:16px;font-size:15px;border-radius:13px}
+#jb .toast{position:fixed;right:24px;bottom:24px;background:#123B29;color:#fff;padding:16px 20px;border-radius:14px;font-weight:600;font-size:14px;box-shadow:0 20px 40px rgba(0,0,0,.18);transform:translateY(90px);opacity:0;transition:.35s;z-index:30;max-width:calc(100vw - 48px)}
+#jb .toast.show{transform:none;opacity:1}
+#jb .reveal{animation:jb-up .6s ease both}
+@keyframes jb-up{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@media(max-width:1050px){#jb .toolbar{grid-template-columns:1fr 1fr}#jb .jobs{grid-template-columns:1fr}}
+@media(max-width:760px){
+#jb .app{grid-template-columns:1fr}#jb .sidebar{position:static;height:auto}#jb .nav{flex-direction:row;overflow:auto}#jb .side-profile{display:none}
+#jb .main{padding:24px 18px}#jb .toolbar{grid-template-columns:1fr}#jb .drawer{padding:24px 20px}
+}

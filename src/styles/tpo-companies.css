@@ -1,0 +1,96 @@
+/* Stop wrapper and global styles from shifting this page */
+body:has(#tcomp){display:block;margin:0;padding:0;background:#FAF8F2}
+#root:has(#tcomp){display:block;width:100%;max-width:none;margin:0;padding:0;border:0;text-align:left}
+
+/* Reset styles leaking from other pages */
+#tcomp *{all:revert;margin:0;padding:0;box-sizing:border-box}
+#tcomp *::before,#tcomp *::after{all:revert}
+#tcomp{all:revert;width:100%;min-height:100vh;margin:0;padding:0;text-align:left;line-height:normal;letter-spacing:normal;font-family:Inter,sans-serif;font-size:16px;background:#FAF8F2;color:#101613}
+
+#tcomp a{text-decoration:none;color:inherit}
+#tcomp button{font-family:Inter,sans-serif}
+#tcomp .app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+#tcomp .sidebar{background:#123B29;color:#DCE8DE;padding:28px 20px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+#tcomp .logo{font-family:"Plus Jakarta Sans";font-size:27px;font-weight:800;color:#fff;padding:0 10px 28px}
+#tcomp .logo span{color:#8FC7A6}
+#tcomp .nav{display:flex;flex-direction:column;align-items:stretch;gap:5px;background:none;border:0;padding:0;position:static;text-align:left}
+#tcomp .nav a{padding:12px 13px;border-radius:11px;font-size:14px;font-weight:500;display:flex;justify-content:space-between}
+#tcomp .nav a:hover{background:rgba(255,255,255,.07);color:#fff}
+#tcomp .nav a.active{background:#fff;color:#123B29;font-weight:700}
+#tcomp .badge{background:#DCEBDD;color:#1E5B3F;font-size:11px;font-weight:800;padding:2px 7px;border-radius:99px}
+#tcomp .side-profile{margin-top:auto;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px}
+#tcomp .avatar{width:42px;height:42px;border-radius:50%;background:#8FC7A6;color:#123B29;display:grid;place-items:center;font-weight:800;margin-bottom:11px}
+#tcomp .side-profile b{color:#fff;font-size:14px;display:block}
+#tcomp .side-profile span{font-size:12px;color:#AFC4B4}
+#tcomp .logout{margin-top:14px;font-size:13px;font-weight:600}
+
+#tcomp .main{padding:30px 36px 60px;max-width:1280px;width:100%;margin:auto}
+#tcomp .top{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:26px}
+#tcomp .top h1{font-family:"Plus Jakarta Sans";font-size:31px;letter-spacing:-.8px;text-align:left;margin:0}
+#tcomp .top p{color:#68736B;margin-top:5px;font-size:14px}
+#tcomp .top-actions{display:flex;gap:10px;flex-wrap:wrap}
+#tcomp .btn{border:0;background:#123B29;color:#fff;padding:13px 21px;border-radius:12px;font-weight:700;font-size:14px;cursor:pointer}
+#tcomp .btn:hover{background:#1E5B3F;transform:translateY(-1px)}
+#tcomp .btn.ghost{background:#fff;color:#123B29;border:1px solid #DDD6C4}
+
+#tcomp .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:20px}
+#tcomp .stat{background:#fff;border:1px solid #E6DFCE;border-radius:18px;padding:21px;transition:.25s;cursor:pointer}
+#tcomp .stat:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(18,59,41,.08)}
+#tcomp .stat span{font-size:13px;color:#68736B;font-weight:500}
+#tcomp .stat b{font-family:"Plus Jakarta Sans";font-size:31px;display:block;margin:8px 0 4px;letter-spacing:-.8px}
+#tcomp .stat small{color:#1E5B3F;font-weight:600}
+#tcomp .stat.dark{background:#123B29;color:#fff;border-color:#123B29}
+#tcomp .stat.dark span,#tcomp .stat.dark small{color:#AFC4B4}
+
+#tcomp .panel{background:#fff;border:1px solid #E6DFCE;border-radius:20px;padding:24px;margin-bottom:20px}
+#tcomp .panel-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}
+#tcomp .panel h2{font-family:"Plus Jakarta Sans";font-size:19px;letter-spacing:-.4px}
+#tcomp .panel-head span{font-size:13px;color:#68736B;font-weight:600}
+
+#tcomp .toolbar{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:11px;margin-bottom:16px}
+#tcomp .toolbar input,#tcomp .toolbar select{width:100%;padding:12px 14px;border:1px solid #DDD6C4;border-radius:12px;background:#FAF8F2;font:500 14px Inter;outline:none}
+#tcomp .toolbar input:focus,#tcomp .toolbar select:focus{border-color:#1E5B3F;background:#fff;box-shadow:0 0 0 4px rgba(30,91,63,.1)}
+
+#tcomp .company{display:flex;gap:15px;align-items:center;padding:17px 0;border-top:1px solid #EEE8D8}
+#tcomp .company:first-of-type{border-top:0}
+#tcomp .c-logo{width:50px;height:50px;border-radius:14px;background:#EAF0E6;color:#123B29;display:grid;place-items:center;font-family:"Plus Jakarta Sans";font-weight:800;flex-shrink:0}
+#tcomp .c-info{flex:1;min-width:0}
+#tcomp .c-info b{font-size:15px}
+#tcomp .c-info p{color:#68736B;font-size:12px;margin-top:4px;line-height:1.6}
+#tcomp .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+#tcomp .tags span{font-size:11px;font-weight:600;background:#F3EFE2;padding:4px 8px;border-radius:99px;color:#5B675F}
+#tcomp .status{padding:6px 11px;border-radius:99px;font-size:11px;font-weight:800;white-space:nowrap;text-transform:capitalize}
+#tcomp .status.pending{background:#FFF3D6;color:#8A6414}
+#tcomp .status.approved{background:#E7F2EA;color:#1E5B3F}
+#tcomp .status.rejected{background:#FDECEC;color:#9B2C2C}
+#tcomp .actions{display:flex;gap:7px}
+#tcomp .small-btn{border:1px solid #DDD6C4;background:#fff;padding:9px 13px;border-radius:10px;font-weight:700;font-size:12px;cursor:pointer}
+#tcomp .small-btn.primary{background:#123B29;color:#fff;border-color:#123B29}
+#tcomp .small-btn.danger{color:#9B2C2C}
+#tcomp .small-btn.danger:hover{background:#FDECEC;border-color:#9B2C2C}
+#tcomp .empty{text-align:center;padding:38px 18px;color:#68736B}
+#tcomp .empty b{font-family:"Plus Jakarta Sans";color:#101613;display:block;font-size:17px;margin-bottom:7px}
+
+#tcomp .modal-bg{position:fixed;inset:0;background:rgba(16,22,19,.45);backdrop-filter:blur(3px);display:none;place-items:center;z-index:20;padding:20px}
+#tcomp .modal-bg.show{display:grid}
+#tcomp .modal{background:#FAF8F2;border-radius:22px;padding:30px;max-width:520px;width:100%;max-height:92vh;overflow-y:auto;animation:tcomp-up .35s ease both}
+#tcomp .modal h3{font-family:"Plus Jakarta Sans";font-size:23px;letter-spacing:-.5px}
+#tcomp .modal .hint{color:#68736B;font-size:13px;margin:7px 0 22px;line-height:1.6}
+#tcomp label{font-size:13px;font-weight:600;display:block;margin:15px 0 7px}
+#tcomp .modal input,#tcomp .modal select{width:100%;padding:12px 14px;border:1px solid #DDD6C4;border-radius:12px;background:#fff;font:500 14px Inter;outline:none}
+#tcomp .modal-actions{display:flex;gap:10px;margin-top:24px}
+#tcomp .modal-actions button{flex:1;padding:14px;border-radius:12px;font-weight:700;cursor:pointer}
+#tcomp .cancel{border:1px solid #DDD6C4;background:#fff}
+#tcomp .confirm{border:0;background:#123B29;color:#fff}
+
+#tcomp .toast{position:fixed;right:24px;bottom:24px;background:#123B29;color:#fff;padding:16px 20px;border-radius:14px;font-weight:600;font-size:14px;box-shadow:0 20px 40px rgba(0,0,0,.18);transform:translateY(90px);opacity:0;transition:.35s;z-index:30;max-width:calc(100vw - 48px)}
+#tcomp .toast.show{transform:none;opacity:1}
+#tcomp .reveal{animation:tcomp-up .6s ease both}
+@keyframes tcomp-up{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+
+@media(max-width:1050px){#tcomp .stats{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+#tcomp .app{grid-template-columns:1fr}#tcomp .sidebar{position:static;height:auto}#tcomp .nav{flex-direction:row;overflow:auto}#tcomp .side-profile{display:none}
+#tcomp .main{padding:24px 18px}#tcomp .top{flex-direction:column;align-items:flex-start}#tcomp .toolbar{grid-template-columns:1fr}
+#tcomp .company{align-items:flex-start;flex-wrap:wrap}
+}
